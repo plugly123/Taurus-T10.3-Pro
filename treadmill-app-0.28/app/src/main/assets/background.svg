@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" width="480" height="640">
+  <defs><linearGradient id="g" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86d14a"/><stop offset="1" stop-color="#2fae74"/></linearGradient></defs>
+  <rect width="480" height="640" fill="url(#g)"/>
+  <circle cx="240" cy="265" r="195" fill="#ffe066"/>
+  <g stroke="#17315c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- treadmill: posts, rail, deck -->
+    <path fill="none" stroke-width="20" d="M392 515 L414 322 H350"/>
+    <path fill="none" stroke="#cfe3f2" stroke-width="8" d="M392 515 L414 322 H350"/>
+    <path fill="#2c4a7a" d="M45 512 L360 488 L445 528 L120 566 Z"/>
+    <path fill="#6fd3ee" d="M82 515 L352 495 L410 525 L128 550 Z"/>
+    <path fill="#ef6a4c" d="M45 512 L120 566 V595 L45 538 Z M120 566 L445 528 V555 L120 595 Z"/>
+    <!-- legs -->
+    <path fill="none" stroke-width="18" d="M212 405 L178 455 L128 452 M267 405 L308 446 L298 497"/>
+    <!-- trainers -->
+    <path fill="#8b5cf6" d="M130 432 Q106 428 94 462 Q90 478 108 478 L132 476 Q148 456 130 432 Z"/>
+    <path fill="#8b5cf6" d="M284 486 Q282 520 292 524 H348 Q362 504 336 498 Q316 494 312 484 Z"/>
+    <!-- arms -->
+    <path fill="none" stroke-width="16" d="M172 280 Q120 280 118 225 M308 285 Q345 350 376 324"/>
+    <circle cx="118" cy="216" r="19" fill="#fff"/><circle cx="378" cy="323" r="19" fill="#fff"/>
+    <!-- bottle body, neck and cap -->
+    <rect x="208" y="115" width="64" height="46" fill="#bfe9ff"/>
+    <rect x="196" y="82" width="88" height="40" rx="10" fill="#ff6b5e"/>
+    <path fill="#58c4f5" d="M208 150 Q168 170 168 212 V384 Q168 415 200 415 H280 Q312 415 312 384 V212 Q312 170 272 150 Z"/>
+    <path fill="#fff" d="M168 318 H312 V362 H168 Z"/>
+  </g>
+  <!-- shine, face, headband stripe -->
+  <path fill="none" stroke="#d8f3ff" stroke-width="11" stroke-linecap="round" d="M188 212 V296"/>
+  <path fill="none" stroke="#ff6b5e" stroke-width="16" d="M174 197 Q240 177 306 197"/>
+  <g fill="#fff" stroke="#17315c" stroke-width="5"><ellipse cx="217" cy="237" rx="19" ry="23"/><ellipse cx="267" cy="237" rx="19" ry="23"/></g>
+  <g fill="#17315c"><circle cx="222" cy="241" r="9"/><circle cx="272" cy="241" r="9"/></g>
+  <path fill="#8c2f39" stroke="#17315c" stroke-width="5" stroke-linejoin="round" d="M209 273 Q242 281 275 273 Q268 309 242 309 Q216 309 209 273 Z"/>
+  <path fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" d="M58 285 H112 M42 325 H98 M66 365 H118"/>
+  <path fill="#58c4f5" stroke="#17315c" stroke-width="5" d="M343 150 q-24 34 0 42 q24 -8 0 -42 Z M377 202 q-16 24 0 30 q16 -6 0 -30 Z"/>
+</svg>
