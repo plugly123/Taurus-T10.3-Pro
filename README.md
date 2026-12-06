@@ -1,4 +1,4 @@
-I own a Taurus-T10.3-Pro treadmill, the Pafers apps that are used with the treadmill are from 2013 and no longer supported, you can install kinomap this is supported but I didn't want another subscription.
+I own a Taurus-T10.3-Pro treadmill, the Pafers apps that are used with the treadmill are from 2013 and no longer supported.
 
 Due to the treadmill only having a LED screen it was very limited.
 So I decided to create a new app by using REA and Claude to reverse and then compile something new.
