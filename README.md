@@ -10,4 +10,4 @@ The app has only been tested on a Samsung Galaxy Tab A.
 
 It connects to my Garmin watch has a foot pod.
 
-Zwift is supported.
+Zwift is supported, tested using an Ipad
